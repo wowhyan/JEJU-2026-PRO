@@ -1,0 +1,6 @@
+{
+  "name": "濟州島親子三代同堂五天四夜旅遊小工具",
+  "description": "專為手機瀏覽優化、具備原生APP質感的濟州島親子三代同堂旅遊手冊、智慧行程時間軸、雨天備案與多人拆帳記帳工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
